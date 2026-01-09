@@ -1,0 +1,24 @@
+{
+  "widgets": [
+    {
+      "id": 0,
+      "widget_type": "carousel",
+      "section": "Top 10 Shows"
+    },
+    {
+      "id": 1,
+      "widget_type": "upcoming",
+      "section": "New Episode"
+    },
+    {
+      "id": 2,
+      "widget_type": "popular",
+      "section": "Most watched on OTTPlay"
+    },
+    {
+      "id": 3,
+      "widget_type": "new_release",
+      "section": "New Releases"
+    }
+  ]
+}
